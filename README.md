@@ -15,6 +15,8 @@
 ![PWA](https://img.shields.io/badge/PWA-ready-5A0FC8?logo=pwa&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+### [▶ Canlı demo / Live demo](https://bekotwojz.github.io/versiye-webapp/) &nbsp;·&nbsp; PIN: `1234`
+
 **🇹🇷 [Türkçe](#-türkçe)** · **🇬🇧 [English](#-english)**
 
 <img src="docs/screenshots/dashboard.png" alt="Dashboard" width="900" />
@@ -109,6 +111,9 @@ npm run dev        # http://localhost:5173  (PIN: 1234)
 | `npm run preview` | Derlenmiş sürümü yerelde sunar |
 | `npm run icons` | `scripts/icons.mjs` ile PWA ikonlarını yeniden üretir |
 
+**Yayın:** `main` dalına her gönderimde `.github/workflows/deploy.yml` uygulamayı derleyip GitHub Pages'e yayınlar
+(`BASE_PATH=/versiye-webapp/`). Doğrudan açılan alt sayfalar için `404.html` olarak `index.html`'in kopyası kullanılır.
+
 İsteğe bağlı: `.env.example` dosyasını `.env` olarak kopyalayıp varsayılan PIN'i (`VITE_DEFAULT_PIN`) ve işletme
 adını (`VITE_DEFAULT_SHOP_NAME`) değiştirebilirsiniz.
 
@@ -199,7 +204,8 @@ npm run dev        # http://localhost:5173  (PIN: 1234)
 ```
 
 `npm run build` type-checks and builds into `dist/`; `npm run preview` serves the build; `npm run icons` regenerates
-the PWA icons. Optionally copy `.env.example` to `.env` to change the default PIN (`VITE_DEFAULT_PIN`) and shop name
+the PWA icons. Every push to `main` is built and deployed to GitHub Pages by `.github/workflows/deploy.yml`
+(`BASE_PATH=/versiye-webapp/`, with `index.html` copied to `404.html` so deep links work). Optionally copy `.env.example` to `.env` to change the default PIN (`VITE_DEFAULT_PIN`) and shop name
 (`VITE_DEFAULT_SHOP_NAME`).
 
 ### Architecture
