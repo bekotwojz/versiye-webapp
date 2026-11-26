@@ -95,7 +95,7 @@ işletmeye ait marka, veri ve sunucu bağlantısı tamamen kaldırılmıştır. 
 
 ### Kurulum ve çalıştırma
 
-Gereksinim: Node.js 20+
+Gereksinim: Node.js 22.12+ (npm 11 önerilir)
 
 ```bash
 git clone https://github.com/bekotwojz/versiye-webapp.git
@@ -194,7 +194,7 @@ sharp (icon generation)
 
 ### Getting started
 
-Requires Node.js 20+.
+Requires Node.js 22.12+ (npm 11 recommended).
 
 ```bash
 git clone https://github.com/bekotwojz/versiye-webapp.git
